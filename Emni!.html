@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<title>সম্পর্কের প্রতিশ্রুতি যাচাই | Relationship Commitment Check</title>
+<meta name="claude:search" content="A short bilingual questionnaire in Bangla and English about a romantic relationship. It asks 18 questions and scores satisfaction, alternatives, investment, commitment and partner responsiveness using the Investment Model from relationship research, then describes the person’s relationship state. Similar to a relationship quiz or commitment assessment.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;700&family=Bricolage+Grotesque:wght@500;700&family=Newsreader:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F1F5F7;--card:#fff;--ink:#17252E;--muted:#5A6A74;--line:#D3DDE3;--teal:#1F6F78;--rose:#B8385A;--gold:#A8731A;--track:#E2E9ED;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E1A20;--card:#162830;--ink:#E6EEF2;--muted:#9DB0BA;--line:#2A404B;--teal:#5CC0CB;--rose:#F08AA4;--gold:#E3B35A;--track:#243842}}
+:root[data-theme="dark"]{--bg:#0E1A20;--card:#162830;--ink:#E6EEF2;--muted:#9DB0BA;--line:#2A404B;--teal:#5CC0CB;--rose:#F08AA4;--gold:#E3B35A;--track:#243842}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hind Siliguri","Newsreader",Georgia,serif;font-size:19px;line-height:1.65}
+html[lang="en"] body{font-family:"Newsreader",Georgia,serif;line-height:1.55}
+main{max-width:680px;margin:0 auto;padding:20px 20px 64px}
+h1,h2,h3,.q,.btn,.opt,.row,.formula,summary,.lang button{font-family:"Hind Siliguri","Bricolage Grotesque","Segoe UI",system-ui,sans-serif}
+html[lang="en"] :is(h1,h2,h3,.q,.btn,.opt,.row,.formula,summary,.lang button){font-family:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif}
+.lang{display:flex;justify-content:flex-end;gap:6px;margin-bottom:18px}
+.lang button{font-size:16px;font-weight:500;border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:6px 14px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--teal);color:var(--bg);border-color:var(--teal)}
+h1{font-size:clamp(32px,7vw,48px);line-height:1.25;margin:0 0 16px;font-weight:700}
+h2{font-size:28px;margin:0 0 8px;line-height:1.3;font-weight:700}
+h3{font-size:19px;margin:0 0 4px;font-weight:700}
+p{margin:0 0 14px;max-width:62ch}
+.muted{color:var(--muted);font-size:17px}
+.btn{font-size:18px;font-weight:700;border:0;border-radius:10px;padding:12px 22px;background:var(--teal);color:var(--bg);cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn:focus-visible,.opt:focus-visible,.lang button:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.hidden{display:none}
+.bar{height:6px;background:var(--track);border-radius:3px;margin:0 0 20px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--teal);transition:width .3s}
+.q{font-size:clamp(22px,4.5vw,27px);font-weight:500;line-height:1.5;margin:0 0 6px;min-height:4.5em}
+.dim{font-size:16px;color:var(--muted);margin-bottom:12px}
+.scale{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin:18px 0 8px}
+.opt{aspect-ratio:1;font-size:20px;font-weight:700;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);cursor:pointer}
+.opt:hover{border-color:var(--teal)}
+.opt.on{background:var(--teal);color:var(--bg);border-color:var(--teal)}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--muted)}
+.nav{display:flex;justify-content:space-between;margin-top:28px}
+.state{background:var(--card);border:1.5px solid var(--line);border-left:8px solid var(--teal);border-radius:12px;padding:22px;margin:8px 0 26px}
+.state h2{margin-bottom:10px}
+.meter{margin:0 0 16px}
+.meter .row{display:flex;justify-content:space-between;gap:12px;font-weight:500;font-size:17px;margin-bottom:5px}
+.meter .track{height:12px;background:var(--track);border-radius:6px;overflow:hidden}
+.meter .fill{height:100%;border-radius:6px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:0 0 18px}
+.formula{font-weight:700;font-size:18px}
+details{margin:14px 0}
+summary{cursor:pointer;font-weight:500}
+ul{padding-left:20px;margin:8px 0}
+li{margin-bottom:6px}
+.tiny{font-size:16px;color:var(--muted)}
+a.btn{display:inline-block;text-decoration:none}
+textarea{width:100%;font:inherit;font-size:15px;line-height:1.5;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;margin:0 0 14px;resize:vertical}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<main>
+
+<div class="lang" role="group" aria-label="Language">
+  <button id="l-bn" aria-pressed="true">বাংলা</button>
+  <button id="l-en" aria-pressed="false">English</button>
+</div>
+
+<section id="intro">
+  <h1 data-k="title"></h1>
+  <p data-k="intro1"></p>
+  <p class="muted" data-k="intro2"></p>
+  <div class="note"><h3 data-k="basedH"></h3><p class="muted" style="margin:0" data-k="basedP"></p></div>
+  <button class="btn" id="start" data-k="start"></button>
+</section>
+
+<section id="quiz" class="hidden" aria-live="polite">
+  <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="18"><i id="prog"></i></div>
+  <div class="dim" id="count"></div>
+  <p class="q" id="qtext"></p>
+  <div class="scale" id="scale" role="radiogroup"></div>
+  <div class="ends"><span data-k="end1"></span><span data-k="end7"></span></div>
+  <div class="nav">
+    <button class="btn ghost" id="back" data-k="back"></button>
+    <button class="btn" id="next" disabled></button>
+  </div>
+</section>
+
+<section id="result" class="hidden">
+  <div class="state" id="stateBox">
+    <h2 id="stateName"></h2>
+    <p id="stateText"></p>
+    <p class="muted" id="stateAdvice" style="margin:0"></p>
+  </div>
+  <h3 style="margin-bottom:14px" data-k="scoresH"></h3>
+  <div id="meters"></div>
+  <div class="note">
+    <div class="formula" data-k="formula"></div>
+    <p style="margin:10px 0 0" id="calcText"></p>
+  </div>
+  <div class="note" id="gapNote"></div>
+  <div class="note"><h3 data-k="mailH"></h3><p class="muted" data-k="mailP"></p><textarea id="mailBody" rows="7" readonly aria-label="Email preview"></textarea><a class="btn" id="mailLink" href="#" target="_blank" rel="noopener" data-k="mailBtn"></a></div>
+  <details><summary data-k="howH"></summary><ul id="howList"></ul></details>
+  <details><summary data-k="limH"></summary><p class="tiny" data-k="limP"></p></details>
+  <button class="btn ghost" id="again" data-k="again"></button>
+</section>
+
+</main>
+
+<script>
+(function(){
+  var scales=["S","S","S","S","A","A","A","I","I","I","I","C","C","C","C","R","R","R"];
+  var rev={3:1,14:1};
+  var T={
+  bn:{
+    title:"আপনার সম্পর্কে প্রতিশ্রুতি কতটা, আর কেন?",
+    intro1:"আপনার বর্তমান বা সবচেয়ে সাম্প্রতিক প্রেমের সম্পর্ক নিয়ে ১৮টি ছোট প্রশ্নের উত্তর দিন। গবেষকরা সম্পর্ক টিকে থাকার সঙ্গে যে পাঁচটি বিষয়ের যোগ পেয়েছেন, তার প্রতিটির স্কোর এবং আপনি এখন কোথায় আছেন তার সহজ ব্যাখ্যা পাবেন।",
+    intro2:"সময় লাগবে প্রায় তিন মিনিট। আপনার উত্তর নিজে থেকে কোথাও সংরক্ষণ বা পাঠানো হয় না। শেষে চাইলে ফলাফল ইমেইলে পাঠাতে পারবেন।",
+    basedH:"এটি কিসের ওপর ভিত্তি করে",
+    basedP:"রাসবাল্টের ইনভেস্টমেন্ট মডেল (১৯৮০) অনুযায়ী, সন্তুষ্টি ও বিনিয়োগ বাড়লে প্রতিশ্রুতি বাড়ে, আর আকর্ষণীয় বিকল্প থাকলে কমে। পরবর্তী মেটা-বিশ্লেষণে (লে ও অ্যাগনিউ, ২০০৩ ও অন্যান্য) অনেক গবেষণায় এটি যাচাই হয়েছে, আর নতুন গবেষণায় সঙ্গী কতটা সাড়া দেন সেটিও যোগ হয়েছে।",
+    start:"শুরু করুন",back:"আগের প্রশ্ন",next:"পরের প্রশ্ন",see:"ফলাফল দেখুন",
+    count:function(a,b){return a+" নম্বর প্রশ্ন, মোট "+b+"টি"},
+    end1:"১ = একেবারেই একমত নই",end7:"৭ = পুরোপুরি একমত",
+    scoresH:"আপনার স্কোর (০–১০০)",
+    names:{S:"সন্তুষ্টি",A:"আকর্ষণীয় বিকল্প",I:"বিনিয়োগ",C:"প্রতিশ্রুতি (আপনার উত্তর)",R:"সঙ্গীর সাড়া দেওয়া"},
+    pred:"প্রতিশ্রুতির পূর্বাভাস (মডেল)",
+    formula:"প্রতিশ্রুতির পূর্বাভাস = সন্তুষ্টি + বিনিয়োগ − বিকল্প",
+    reported:"আপনি দিয়েছেন",
+    gapH:"আপনার উত্তর বনাম মডেলের পূর্বাভাস",
+    gapHi:"আপনার জানানো প্রতিশ্রুতি মডেলের পূর্বাভাসের চেয়ে <b>বেশি</b>। সন্তুষ্টি, বিনিয়োগ ও বিকল্পের বাইরেও কিছু আপনাকে সম্পর্কে ধরে রেখেছে, যেমন মূল্যবোধ, কথা দেওয়া বা সবার একসঙ্গে দেখা কোনো স্বপ্ন।",
+    gapLo:"আপনার জানানো প্রতিশ্রুতি মডেলের পূর্বাভাসের চেয়ে <b>কম</b>। সন্দেহ, আগের কোনো কষ্ট বা এই প্রশ্নগুলোর বাইরের কিছু আপনাকে পিছিয়ে রাখছে হতে পারে।",
+    gapOk:"আপনার জানানো প্রতিশ্রুতি অন্য স্কোর থেকে মডেলের পূর্বাভাসের কাছাকাছি। আপনার উত্তর গবেষণার বর্ণিত ধরনের সঙ্গে মেলে।",
+    rHi:"সঙ্গীর সাড়া দেওয়ার স্কোর বেশি। গবেষণায় এটি সময়ের সঙ্গে বেশি সন্তুষ্টির সঙ্গে যুক্ত।",
+    rLo:"সঙ্গীর সাড়া দেওয়ার স্কোর কম। বোঝা ও যত্ন পাওয়ার অনুভূতি সন্তুষ্টির সঙ্গে যুক্ত, তাই সঙ্গীর সঙ্গে এ নিয়ে কথা বলা কাজে লাগতে পারে।",
+    rMid:"সঙ্গীর সাড়া দেওয়ার স্কোর মাঝামাঝি।",
+    howH:"হিসাব কীভাবে হয়",
+    how:["প্রতিটি উত্তর ১ থেকে ৭। উল্টো ধরনের প্রশ্নে সংখ্যা উল্টে নেওয়া হয় (১ হয় ৭)।","প্রতিটি বিভাগের গড়কে ০–১০০ করা হয়: (গড় − ১) ÷ ৬ × ১০০।","পূর্বাভাসিত প্রতিশ্রুতি ইনভেস্টমেন্ট মডেলের সমীকরণ থেকে আসে, ০–১০০ এ নামানো হয়।","আপনার জানানো প্রতিশ্রুতির সঙ্গে তুলনা করা হয়। ১৫ পয়েন্টের বেশি পার্থক্য হলে আলাদা করে বলা হয়।","৬০ বা তার বেশি মানে “বেশি”, ৪০ বা তার কম মানে “কম”। সঙ্গীর সাড়া দেওয়া সমীকরণে নেই, তবে প্রেক্ষাপট দেয়।"],
+    limH:"এই যাচাইয়ের সীমা",
+    limP:"প্রশ্নগুলো গবেষণার ধারণা থেকে আমার নিজের ভাষায় লেখা, প্রকাশিত স্কেল নয়, তাই স্কোর বৈজ্ঞানিকভাবে যাচাই করা নয়। এটি নিজেকে বোঝার একটি সরঞ্জাম, রোগনির্ণয় বা সম্পর্কের পরামর্শ নয়। কোনো সম্পর্কে নিরাপদ বোধ না করলে স্থানীয় সহায়তা সংস্থা বা বিশ্বস্ত কারও সঙ্গে যোগাযোগ করুন।",
+    again:"আবার করুন",
+    mailH:"ফলাফল ইমেইলে পাঠান (ঐচ্ছিক)",
+    mailP:"ইচ্ছা হলে নিচের ফলাফল সাইটের মালিকের কাছে ইমেইলে পাঠাতে পারেন। বোতাম চাপলে আপনার ইমেইল অ্যাপ খুলবে, সেখানে আপনি নিজে “Send” চাপলে তবেই যাবে। এতে আপনার স্কোর ও প্রতিটি প্রশ্নের উত্তর থাকবে। ইচ্ছা না থাকলে কিছু করার দরকার নেই।",
+    mailBtn:"ইমেইল অ্যাপে খুলুন",
+    mailSubj:"সম্পর্কের প্রতিশ্রুতি যাচাইয়ের ফলাফল",
+    items:["আমি আমাদের সম্পর্কে সন্তুষ্ট।","আমাদের সম্পর্কটি আমার আদর্শ সম্পর্কের কাছাকাছি।","আমাদের সম্পর্ক আমাকে বেশির ভাগ সময় সুখী রাখে।","আমাদের সম্পর্ক আমার পরিচিত অন্য অনেকের সম্পর্কের চেয়ে অনেক খারাপ।","আমরা একসঙ্গে না থাকলে আমি আকর্ষণীয় অন্য কাউকে খুঁজে পেতাম।","ঘনিষ্ঠতা ও সঙ্গের যে চাহিদা আমার আছে, তা এই সম্পর্কের বাইরেও সহজে পূরণ হতে পারে।","যাদের সঙ্গে আমি সম্পর্কে জড়াতে পারি, তাদের কেউ কেউ আমার সঙ্গীর চেয়ে আমার জন্য বেশি মানানসই হতো।","এই সম্পর্কের পেছনে আমি অনেক সময় ও পরিশ্রম দিয়েছি।","আমার জীবনের অনেক কিছু, যেমন বন্ধু, বাসা ও ভবিষ্যৎ পরিকল্পনা, আমার সঙ্গীর সঙ্গে জড়িয়ে আছে।","সম্পর্কটি ভেঙে গেলে আমার কাছে মূল্যবান অনেক কিছু হারাব।","আমাদের স্মৃতি, জিনিসপত্র ও লক্ষ্য এমনভাবে মিশে আছে যে আলাদা করা কঠিন হবে।","আমি চাই আমাদের সম্পর্ক অনেক দিন টিকে থাকুক।","আমি এই সম্পর্ককে সফল করতে প্রতিশ্রুতিবদ্ধ।","কয়েক বছর পরেও আমি নিজেকে আমার সঙ্গীর সঙ্গে দেখতে পাই।","আমি সম্পর্কটি শেষ করে দেওয়ার কথা গুরুত্ব দিয়ে ভেবেছি।","আমার সঙ্গী বোঝেন আমি কী অনুভব করছি এবং আমার কী দরকার।","আমার একান্ত ভাবনা ও দুশ্চিন্তা সঙ্গীকে বলতে আমি নিরাপদ বোধ করি।","আমি কঠিন কিছু বললে আমার সঙ্গী যত্নের সঙ্গে সাড়া দেন।"],
+    st:{
+      secure:["নিরাপদ ও গভীরভাবে জড়িত","আপনি সুখী, সম্পর্কে থাকতে চান, আর বাইরের কিছু আপনাকে জোরে টানছে না। গবেষণায় দীর্ঘস্থায়ী সম্পর্কের সঙ্গে সবচেয়ে বেশি মেলে এই ধরনটিই।","যা সম্পর্কটিকে সুখ দেয় তা চালিয়ে যান। মাঝে মাঝে নিজেদের অবস্থা নিয়ে কথা বলুন, যাতে সন্তুষ্টি নিঃশব্দে কমে না যায়।"],
+      secureAlt:["প্রতিশ্রুতিবদ্ধ ও সুখী, কিন্তু বিকল্পও দেখছেন","আপনি সন্তুষ্ট ও প্রতিশ্রুতিবদ্ধ, তবু বাইরে বাস্তব বিকল্প দেখতে পান। এখন আপনার প্রতিশ্রুতি দাঁড়িয়ে আছে সন্তুষ্টি ও বিনিয়োগের ওপর।","বিকল্পগুলো থেকে আপনি কী চান তা খেয়াল করুন, আর সেটি এই সম্পর্কের ভেতরেই চাওয়া যায় কি না ভাবুন।"],
+      invest:["যা গড়েছেন তার জন্য থেকে যাচ্ছেন","সন্তুষ্টি কম, তবু প্রতিশ্রুতি বেশি। মডেল অনুযায়ী বড় বিনিয়োগ সম্পর্ক আনন্দময় না হলেও মানুষকে ধরে রাখতে পারে। অর্থাৎ আপনি থাকছেন সুখের জন্য নয়, বিনিয়োগের জন্য।","নিজেকে জিজ্ঞেস করে দেখতে পারেন, বিনিয়োগই কি থাকার প্রধান কারণ, আর আবার সন্তুষ্ট বোধ করতে কী বদলাতে হবে।"],
+      drift:["দূরে সরে যাচ্ছেন","কম সন্তুষ্টি, আকর্ষণীয় বিকল্প আর দুর্বল প্রতিশ্রুতি একসঙ্গে থাকলে মডেল অনুযায়ী সম্পর্ক ছেড়ে যাওয়ার ঝুঁকি সবচেয়ে বেশি।","নিজের কাছে সৎ হওয়ার সময় এটি: সম্পর্ক ঠিক করতে চান, না এগিয়ে যেতে চান। দুই ক্ষেত্রেই একজন কাউন্সেলরের সঙ্গে কথা বলা সাহায্য করতে পারে।"],
+      notyet:["সুখী, কিন্তু এখনো প্রতিশ্রুতিবদ্ধ নন","সম্পর্কটি আপনার ভালো লাগে, কিন্তু প্রতিশ্রুতি এখনো সেই জায়গায় পৌঁছায়নি। কম বিনিয়োগ বা লোভনীয় বিকল্প প্রায়ই এর কারণ হয়।","কী পেলে আপনি প্রস্তুত বোধ করবেন, বা কী আপনাকে আটকে রাখছে, তা ভেবে দেখুন।"],
+      low:["কম সন্তুষ্টি, কম প্রতিশ্রুতি","আপনি খুব সুখী নন, প্রতিশ্রুতিও কম। সন্তুষ্টি বা বিনিয়োগ কোনোটিই সম্পর্ককে ধরে রাখছে না।","আপনার কী প্রয়োজন, আর দুজন মিলে তা নিয়ে কাজ করা যায় কি না, ভেবে দেখুন।"],
+      mixed:["মিশ্র চিত্র","আপনার স্কোর একটি স্পষ্ট ধরনে পড়ে না। এটি খুব স্বাভাবিক, কারণ সম্পর্ক প্রায়ই ধরনগুলোর মাঝামাঝি থাকে।","নিচের আলাদা স্কোরগুলোর কোনটি চোখে পড়ে দেখুন, আর ভাবুন আপনার কাছে কোনটি সবচেয়ে গুরুত্বপূর্ণ।"]
+    }
+  },
+  en:{
+    title:"How committed are you, and why?",
+    intro1:"Answer 18 short questions about your current or most recent romantic relationship. You’ll get a score for five things researchers link to staying together, and a plain-language description of where you stand.",
+    intro2:"It takes about three minutes. Nothing is saved or sent automatically. At the end you can choose to email your result.",
+    basedH:"What it’s based on",
+    basedP:"Rusbult’s Investment Model (1980) says commitment grows with satisfaction and investment, and shrinks when attractive alternatives exist. Later meta-analyses (Le & Agnew, 2003, and others) tested it across many studies, and newer work adds how responsive partners are to each other.",
+    start:"Start the check",back:"Back",next:"Next",see:"See my result",
+    count:function(a,b){return "Question "+a+" of "+b},
+    end1:"1 = Strongly disagree",end7:"7 = Strongly agree",
+    scoresH:"Your scores (0–100)",
+    names:{S:"Satisfaction",A:"Attractive alternatives",I:"Investment",C:"Commitment (reported)",R:"Partner responsiveness"},
+    pred:"Predicted commitment (model)",
+    formula:"Predicted commitment = Satisfaction + Investment − Alternatives",
+    reported:"You reported",
+    gapH:"Reported vs predicted",
+    gapHi:"You report <b>more</b> commitment than the model predicts from your satisfaction, investment and alternatives. Something else may be keeping you committed, such as values, a promise or a shared goal.",
+    gapLo:"You report <b>less</b> commitment than the model predicts. Doubts, past hurt or something not covered by these questions may be holding you back.",
+    gapOk:"Your reported commitment is close to what the model predicts from your other scores. Your answers fit the pattern the research describes.",
+    rHi:"Your partner responsiveness score is high, which research links to higher satisfaction over time.",
+    rLo:"Your partner responsiveness score is low. Feeling understood and cared for is linked to satisfaction, so this may be worth talking about with your partner.",
+    rMid:"Your partner responsiveness score is in the middle range.",
+    howH:"How the calculation works",
+    how:["Each answer is 1–7. Reversed items are flipped (1 becomes 7) before scoring.","Each scale’s average is converted to 0–100: (average − 1) ÷ 6 × 100.","Predicted commitment follows the Investment Model equation, rescaled to 0–100.","Your reported commitment is compared with the predicted value. A gap larger than 15 points is flagged.","“High” means 60 or above, and “low” means 40 or below. Partner responsiveness adds context but is not part of the equation."],
+    limH:"Limits of this check",
+    limP:"The questions are original wordings of the constructs from the research papers, not the published scales, so the scores have not been validated. This is a reflection tool, not a diagnosis or relationship advice. If you feel unsafe in a relationship, please contact a local support service or someone you trust.",
+    again:"Take it again",
+    mailH:"Email your result (optional)",
+    mailP:"If you want, you can email the result below to the site owner. The button opens your email app, and nothing is sent until you press Send there. The email contains your scores and your answer to every question. If you don’t want to share, you don’t need to do anything.",
+    mailBtn:"Open in my email app",
+    mailSubj:"Relationship Commitment Check result",
+    items:["I feel satisfied with our relationship.","Our relationship is close to my ideal relationship.","Our relationship makes me happy more often than not.","Our relationship is much worse than most others I know.","If we weren’t together, I would find someone else appealing to be with.","My needs for closeness and company could easily be met outside this relationship.","Other people I could date would be a better fit for me than my partner.","I have put a great deal of time and effort into this relationship.","Many parts of my life, such as friends, home and plans, are tied up with my partner.","I would lose a lot that matters to me if this relationship ended.","We share memories, possessions and goals that would be hard to separate.","I want our relationship to last for a very long time.","I am committed to making this relationship work.","I see myself with my partner several years from now.","I have thought seriously about ending the relationship.","My partner understands what I’m feeling and what I need.","I feel safe telling my partner my private thoughts and worries.","When I share something difficult, my partner responds with care."],
+    st:{
+      secure:["Secure and invested","You’re happy, you plan to stay, and nothing outside the relationship is pulling hard at you. This is the pattern the research links most closely to lasting relationships.","Keep doing what feeds satisfaction. Check in on it regularly so it doesn’t slide unnoticed."],
+      secureAlt:["Committed and happy, with other options","You’re satisfied and committed, but you also see real alternatives. Satisfaction and investment are carrying your commitment.","Notice what the alternatives offer that you want, and whether you can ask for it within this relationship."],
+      invest:["Staying because of what you’ve built","Satisfaction is low, yet commitment is high. In the model, a large investment can keep someone committed even when the relationship isn’t rewarding. That is staying through investment rather than through happiness.","It may help to ask whether the investment is the main reason you stay, and what would need to change to feel satisfied again."],
+      drift:["Drifting away","Low satisfaction, appealing alternatives and weak commitment together are the combination the model links most to leaving.","This is a moment to be honest with yourself about whether you want to repair things or move on. Talking with a counsellor can help either way."],
+      notyet:["Happy but not yet committed","You enjoy the relationship, but commitment hasn’t caught up. Low investment or tempting alternatives often explain this gap.","Think about what would make you feel ready, or what is holding you back."],
+      low:["Low satisfaction, low commitment","You’re not very happy and not very committed. Neither satisfaction nor investment is holding the relationship together.","Consider what you need and whether it’s something the two of you can work on."],
+      mixed:["Mixed picture","Your scores don’t fall into one clear pattern. That is common, and relationships often sit between categories.","Look at which individual scores stand out below, and think about what they say about what matters most to you."]
+    }
+  }};
+  var colors={S:"var(--teal)",A:"var(--rose)",I:"var(--gold)",C:"var(--teal)",R:"var(--teal)"};
+  var lang="bn",ans=[],i=0,done=false;
+  var $=function(id){return document.getElementById(id)};
+  var bnd="০১২৩৪৫৬৭৮৯";
+  function N(x){x=String(x);return lang==="bn"?x.replace(/[0-9]/g,function(d){return bnd[d]}):x}
+  function show(id){["intro","quiz","result"].forEach(function(x){$(x).classList.toggle("hidden",x!==id)});window.scrollTo(0,0)}
+
+  function labels(){
+    var t=T[lang];
+    document.documentElement.lang=lang;
+    $("l-bn").setAttribute("aria-pressed",lang==="bn");$("l-en").setAttribute("aria-pressed",lang==="en");
+    document.querySelectorAll("[data-k]").forEach(function(e){var v=t[e.getAttribute("data-k")];if(typeof v==="string")e.textContent=v});
+    $("howList").innerHTML=t.how.map(function(x){return "<li>"+x+"</li>"}).join("");
+    $("scale").setAttribute("aria-label",lang==="bn"?"১ থেকে ৭ এর মধ্যে উত্তর দিন":"Answer from 1 to 7");
+  }
+  function render(){
+    var t=T[lang];
+    $("count").textContent=t.count(N(i+1),N(18));
+    $("qtext").textContent=t.items[i];
+    $("prog").style.width=(i/18*100)+"%";
+    $("prog").parentNode.setAttribute("aria-valuenow",i);
+    var box=$("scale");box.innerHTML="";
+    for(var v=1;v<=7;v++){
+      var b=document.createElement("button");
+      b.className="opt"+(ans[i]===v?" on":"");
+      b.textContent=N(v);b.setAttribute("role","radio");
+      b.setAttribute("aria-checked",ans[i]===v?"true":"false");
+      b.onclick=(function(val){return function(){ans[i]=val;render()}})(v);
+      box.appendChild(b);
+    }
+    $("next").disabled=!ans[i];
+    $("next").textContent=i===17?t.see:t.next;
+    $("back").style.visibility=i===0?"hidden":"visible";
+  }
+  function score(){
+    var sum={},n={};
+    scales.forEach(function(s,k){var v=ans[k];if(rev[k])v=8-v;sum[s]=(sum[s]||0)+v;n[s]=(n[s]||0)+1});
+    var o={};Object.keys(sum).forEach(function(k){o[k]=Math.round((sum[k]/n[k]-1)/6*100)});return o;
+  }
+  var HI=60,LO=40;
+  function classify(p){
+    var S=p.S,A=p.A,I=p.I,C=p.C;
+    if(S>=HI&&C>=HI&&A<HI)return["secure","var(--teal)"];
+    if(S>=HI&&C>=HI)return["secureAlt","var(--teal)"];
+    if(S<=LO&&C>=HI&&I>=HI)return["invest","var(--gold)"];
+    if(S<=LO&&C<=LO&&A>=HI)return["drift","var(--rose)"];
+    if(S>=HI&&C<=LO)return["notyet","var(--gold)"];
+    if(S<=LO&&C<=LO)return["low","var(--rose)"];
+    return["mixed","var(--gold)"];
+  }
+  function showResult(){
+    done=true;
+    var t=T[lang],p=score();
+    var pred=Math.max(0,Math.min(100,Math.round((p.S+p.I-p.A+100)/3)));
+    var c=classify(p),s=t.st[c[0]];
+    $("stateName").textContent=s[0];$("stateText").textContent=s[1];$("stateAdvice").textContent=s[2];
+    $("stateBox").style.borderLeftColor=c[1];
+    var h="";
+    ["S","A","I","C","R"].forEach(function(k){
+      h+='<div class="meter"><div class="row"><span>'+t.names[k]+'</span><span>'+N(p[k])+'</span></div><div class="track"><div class="fill" style="width:'+p[k]+'%;background:'+colors[k]+'"></div></div></div>';
+    });
+    h+='<div class="meter"><div class="row"><span>'+t.pred+'</span><span>'+N(pred)+'</span></div><div class="track"><div class="fill" style="width:'+pred+'%;background:var(--gold)"></div></div></div>';
+    $("meters").innerHTML=h;
+    $("calcText").textContent="("+N(p.S)+" + "+N(p.I)+" − "+N(p.A)+" + "+N(100)+") ÷ "+N(3)+" = "+N(pred)+". "+t.reported+": "+N(p.C)+".";
+    var gap=p.C-pred,g=gap>15?t.gapHi:gap<-15?t.gapLo:t.gapOk;
+    var r=p.R>=HI?t.rHi:p.R<=LO?t.rLo:t.rMid;
+    $("gapNote").innerHTML="<h3>"+t.gapH+"</h3><p>"+g+"</p><p style=\"margin:0\">"+r+"</p>";
+    var body=s[0]+"\n\n"+["S","A","I","C","R"].map(function(k){return t.names[k]+": "+N(p[k])+"/"+N(100)}).join("\n")+"\n"+t.pred+": "+N(pred)+"\n\n"+ans.map(function(v,k){return N(k+1)+". "+t.items[k]+" → "+N(v)}).join("\n");
+    $("mailBody").value=body;
+    $("mailLink").href="mailto:niloyahammed811929@gmail.com?subject="+encodeURIComponent(t.mailSubj)+"&body="+encodeURIComponent(body);
+    show("result");
+  }
+  function setLang(l){
+    lang=l;labels();
+    if(!$("quiz").classList.contains("hidden"))render();
+    if(!$("result").classList.contains("hidden"))showResult();
+  }
+  $("l-bn").onclick=function(){setLang("bn")};
+  $("l-en").onclick=function(){setLang("en")};
+  $("start").onclick=function(){i=0;ans=[];done=false;show("quiz");render()};
+  $("next").onclick=function(){if(!ans[i])return;if(i<17){i++;render()}else{$("prog").style.width="100%";showResult()}};
+  $("back").onclick=function(){if(i>0){i--;render()}};
+  $("again").onclick=function(){i=0;ans=[];show("intro")};
+  labels();
+})();
+</script>
+</body>
+</html>
